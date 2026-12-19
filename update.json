@@ -2,7 +2,7 @@
   "app": {
     "versionCode": 3,
     "versionName": "1.0.2",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/main/apk/translator-1.0.2.apk",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/9e652cf2e526b78e19af89bc240db75496d0240c/apk/translator-1.0.2.apk",
     "sha256": "6ef2d82bfd0107d4a2fb84e8a08b37d145452d2364f1d13fbcaca574734d6c68",
     "notes": "Очередь загрузок с процентами и уведомлением, журнал, отмена"
   },
