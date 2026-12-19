@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 3,
-    "versionName": "1.0.2",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/9e652cf2e526b78e19af89bc240db75496d0240c/apk/translator-1.0.2.apk",
-    "sha256": "6ef2d82bfd0107d4a2fb84e8a08b37d145452d2364f1d13fbcaca574734d6c68",
-    "notes": "Очередь загрузок с процентами и уведомлением, журнал, отмена"
+    "versionCode": 4,
+    "versionName": "1.1",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/2ccf668ea34ee53482ceab914188528653cfc961/apk/translator-1.1.apk",
+    "sha256": "62078b71c7a068cacd22da405247410739c1acee333eba55654d5d8a22fd0ece",
+    "notes": "Камера: перевод текста с фото; китайский голос"
   },
   "models": []
 }
