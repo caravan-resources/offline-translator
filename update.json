@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 2,
-    "versionName": "1.0.1",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/main/apk/translator-1.0.1.apk",
-    "sha256": "09b78a7d417c2d574eb9b6d63e6cf79524a72b13ac257e603e721baac3995ee9",
-    "notes": "Очередь загрузок с видимым ходом, журнал, отмена; голос issai только по подтверждению"
+    "versionCode": 3,
+    "versionName": "1.0.2",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/main/apk/translator-1.0.2.apk",
+    "sha256": "6ef2d82bfd0107d4a2fb84e8a08b37d145452d2364f1d13fbcaca574734d6c68",
+    "notes": "Очередь загрузок с процентами и уведомлением, журнал, отмена"
   },
   "models": []
 }
