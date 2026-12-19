@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 4,
-    "versionName": "1.1",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/2ccf668ea34ee53482ceab914188528653cfc961/apk/translator-1.1.apk",
-    "sha256": "62078b71c7a068cacd22da405247410739c1acee333eba55654d5d8a22fd0ece",
-    "notes": "Камера: перевод текста с фото; китайский голос"
+    "versionCode": 5,
+    "versionName": "1.1.1",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/8c5ee515c19e0f9dbdd109c88e4112a9bad665e2/apk/translator-1.1.1.apk",
+    "sha256": "3f865efde05f796718dc9b1f0199f89636004b431650c7f712a51071aca88141",
+    "notes": "Исправлена ошибка камеры на небольших фото"
   },
   "models": []
 }
