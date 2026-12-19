@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 6,
-    "versionName": "1.1.2",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/f5960a67d4ad8301346675441e4b3882b87937a5/apk/translator-1.1.2.apk",
-    "sha256": "8461c7a1bbdbc3b105fd03b31ac0bf3026fb8e6734aeafd2cad4d0eba1b05b9f",
-    "notes": "Кнопка «Убрать фото»; снимки не сохраняются в галерею (настраивается)"
+    "versionCode": 7,
+    "versionName": "1.2",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/0db4d653daf0ce0e3b55fc97425aa4658d77b651/apk/translator-1.2.apk",
+    "sha256": "b5ca6a6bae756db23ab42caa0f5730f682f1d7c77c5bd8dd27cdb31952fbaa61",
+    "notes": "Новый дизайн: экраны Разговор, Текст, Камера, История, Настройки"
   },
   "models": []
 }
