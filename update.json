@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 5,
-    "versionName": "1.1.1",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/8c5ee515c19e0f9dbdd109c88e4112a9bad665e2/apk/translator-1.1.1.apk",
-    "sha256": "3f865efde05f796718dc9b1f0199f89636004b431650c7f712a51071aca88141",
-    "notes": "Исправлена ошибка камеры на небольших фото"
+    "versionCode": 6,
+    "versionName": "1.1.2",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/f5960a67d4ad8301346675441e4b3882b87937a5/apk/translator-1.1.2.apk",
+    "sha256": "8461c7a1bbdbc3b105fd03b31ac0bf3026fb8e6734aeafd2cad4d0eba1b05b9f",
+    "notes": "Кнопка «Убрать фото»; снимки не сохраняются в галерею (настраивается)"
   },
   "models": []
 }
