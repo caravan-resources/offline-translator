@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 9,
-    "versionName": "1.3.1",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/4002ca8f04c592fa536e1b36744da9fee47602d4/apk/translator-1.3.1.apk",
-    "sha256": "32e29a2ae627ca99dec6f9da59458fc2cbcca1f0f4af81b510e9b9c9a97c78a6",
-    "notes": "Найденные названия теперь подставляются в перевод; названия не переводятся в чужое слово"
+    "versionCode": 10,
+    "versionName": "1.3.2",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/d76e6d969691ef88f1fad370b0add184f1110d08/apk/translator-1.3.2.apk",
+    "sha256": "80078fafafba190acff244255d3195abbe2e6763a63b0f83e97efe8677f9f63a",
+    "notes": "Названия из голоса (строчными, двумя словами), пояснение что это за место, плашка Онлайн/Офлайн"
   },
   "models": []
 }
