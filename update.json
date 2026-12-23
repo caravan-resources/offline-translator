@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 13,
-    "versionName": "1.5",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/e22c7663c62c2e3320ead8271887746d5780d45f/apk/translator-1.5.apk",
-    "sha256": "36cb53638313b74597903b9dbdb467094426c20c8f3f48028652c74048b8869b",
-    "notes": "Камера читает китайский (пакет 17 МБ, скачать по Wi-Fi)"
+    "versionCode": 14,
+    "versionName": "1.5.1",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/46df028da05297fdad90a0cc7f3e987ee946ce40/apk/translator-1.5.1.apk",
+    "sha256": "bf8fae413115b9cf57c38fc9548cbb6dc9368885a3aae4e9916f834e78df5b6d",
+    "notes": "Обычные слова больше не принимаются за названия; словарь частых слов и команды; подпись карточки исправлена"
   },
   "models": []
 }
