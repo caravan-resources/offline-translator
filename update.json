@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 10,
-    "versionName": "1.3.2",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/d76e6d969691ef88f1fad370b0add184f1110d08/apk/translator-1.3.2.apk",
-    "sha256": "80078fafafba190acff244255d3195abbe2e6763a63b0f83e97efe8677f9f63a",
-    "notes": "Названия из голоса (строчными, двумя словами), пояснение что это за место, плашка Онлайн/Офлайн"
+    "versionCode": 11,
+    "versionName": "1.3.3",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/50224ea1cc8f0bcc01a7cf68df3ae6e5414644c1/apk/translator-1.3.3.apk",
+    "sha256": "dfd9e157c28e031c6c324b83ea5fe10644405bf52c1a7fc2fc9e6d3228b74e43",
+    "notes": "Название и смысл слов (Жаңаарқа = «новый хребет»), пояснение места, Онлайн/Офлайн"
   },
   "models": []
 }
