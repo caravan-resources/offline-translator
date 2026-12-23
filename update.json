@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 12,
-    "versionName": "1.4",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/7d88580d833bac2b0a46fa2d43a1d6e3dd260b0a/apk/translator-1.4.apk",
-    "sha256": "9f27024c179ace065c39878a0fc695c0297a85fbb19b1ee091d56acdd5f0cf96",
-    "notes": "Встроенная офлайн-база: термины техники, производители, 9 тыс. названий Казахстана и Китая, разговорник"
+    "versionCode": 13,
+    "versionName": "1.5",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/e22c7663c62c2e3320ead8271887746d5780d45f/apk/translator-1.5.apk",
+    "sha256": "36cb53638313b74597903b9dbdb467094426c20c8f3f48028652c74048b8869b",
+    "notes": "Камера читает китайский (пакет 17 МБ, скачать по Wi-Fi)"
   },
   "models": []
 }
