@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 7,
-    "versionName": "1.2",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/0db4d653daf0ce0e3b55fc97425aa4658d77b651/apk/translator-1.2.apk",
-    "sha256": "b5ca6a6bae756db23ab42caa0f5730f682f1d7c77c5bd8dd27cdb31952fbaa61",
-    "notes": "Новый дизайн: экраны Разговор, Текст, Камера, История, Настройки"
+    "versionCode": 8,
+    "versionName": "1.3",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/d802b4de8e4f23084f8f82dd967764de9f526c50/apk/translator-1.3.apk",
+    "sha256": "cf97edffff701c375800813531b7262db7c3cb6dd9f5e4e20212221adf07312e",
+    "notes": "Названия (города, районы, имена) уточняются по Wikidata и запоминаются; короткие правки идут в словарь"
   },
   "models": []
 }
