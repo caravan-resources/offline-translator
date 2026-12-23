@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 14,
-    "versionName": "1.5.1",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/46df028da05297fdad90a0cc7f3e987ee946ce40/apk/translator-1.5.1.apk",
-    "sha256": "bf8fae413115b9cf57c38fc9548cbb6dc9368885a3aae4e9916f834e78df5b6d",
-    "notes": "Обычные слова больше не принимаются за названия; словарь частых слов и команды; подпись карточки исправлена"
+    "versionCode": 15,
+    "versionName": "1.6",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/c311a290c15134e622c86421d652e091f8209cb7/apk/translator-1.6.apk",
+    "sha256": "f5fe540d909d126840e693fc9fb78ac030439b9fcc358c8aed05f7c1ea36c119",
+    "notes": "Кнопка «Другой вариант»: выбор одним нажатием, с обратным переводом на русский; предупреждение, если в переводе пропало «не»"
   },
   "models": []
 }
