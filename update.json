@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 15,
-    "versionName": "1.6",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/c311a290c15134e622c86421d652e091f8209cb7/apk/translator-1.6.apk",
-    "sha256": "f5fe540d909d126840e693fc9fb78ac030439b9fcc358c8aed05f7c1ea36c119",
-    "notes": "Кнопка «Другой вариант»: выбор одним нажатием, с обратным переводом на русский; предупреждение, если в переводе пропало «не»"
+    "versionCode": 16,
+    "versionName": "1.6.1",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/c19561ae405bba36b79487f987548549b07f94bb/apk/translator-1.6.1.apk",
+    "sha256": "c14c38a00d02f437e9179096aae19c2c3f31b0c5afe25d3cb3e03c4b47cf65dd",
+    "notes": "Разговор: города в падежах («в Балхаше»), прошедшее время не теряется, нет пробелов перед запятой; «плохо расслышал — повторите» при неуверенном распознавании; предупреждение о лишнем «не» (kk→ru)"
   },
   "models": []
 }
