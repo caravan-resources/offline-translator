@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 24,
-    "versionName": "1.7.3",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/dd88972f58b22c1527be01664cc2ad8b7546e3c2/apk/translator-1.7.3.apk",
-    "sha256": "d1dfdf8c067354e4a5d7c50b9c3f896c7dda0f2dfd4c4f6b557c7e1c59abfe19",
-    "notes": "Точное распознавание казахской речи (GigaAM, пакет 225 МБ в Настройках); автостоп не путает голос с фоном и не обрывает тихую речь"
+    "versionCode": 25,
+    "versionName": "1.7.4",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/ee4e2aec41e58cacbe2233e25581caaf13144888/apk/translator-1.7.4.apk",
+    "sha256": "e02f2f11d04862851c6dc2067cacbd9eefc10db15e3e2370a156a92c263001e6",
+    "notes": "Разговор: автостоп по голосу (Silero), пауза 2,5 с, режим «Вручную», кнопка «Очистить», «Мои имена»; длинная казахская речь по предложениям, номера цифрами"
   },
   "models": []
 }
