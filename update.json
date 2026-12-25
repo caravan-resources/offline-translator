@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 18,
-    "versionName": "1.6.3",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/6f45162053a3273f2303ad0b65e2f7e130f1c6ab/apk/translator-1.6.3.apk",
-    "sha256": "7323d91604e56e7a5ff8e00a5ecc3f68a1908d131d7dfc9ef82a5449b1674264",
-    "notes": "Камера, китайский: строки склеиваются в абзацы до перевода (слова не рвутся), точнее перевод снимка, «III» вместо «1I1», пометки о пропавших обозначениях (WP6, weichai.com) и запретах (请勿)"
+    "versionCode": 19,
+    "versionName": "1.6.4",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/5efcb5d8675f26dc246e930c5e81f0e36f306d62/apk/translator-1.6.4.apk",
+    "sha256": "8d6ea9441b54df3da3fd2eb2e465e61728b964045f636719dbfcc57b12ae5130",
+    "notes": "Красное предупреждение у перевода правил безопасности (машинный перевод может перевернуть смысл); номера страниц не попадают в текст снимка"
   },
   "models": []
 }
