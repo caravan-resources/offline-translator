@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 20,
-    "versionName": "1.6.5",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/f79c6feedbd23e54716446d1317b72c808e10325/apk/translator-1.6.5.apk",
-    "sha256": "0d1221e3a884b61e0c495771224c78a2dc8dba18546d172dd67c9e61f9b35e8a",
-    "notes": "База v3: фирмы (Weichai, Sany, XCMG, Tonly…) и термины руководств; 82 готовые фразы из руководств zh→ru (строповка, обкатка, ТО) — целиком и по частям"
+    "versionCode": 21,
+    "versionName": "1.7",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/450a939e33512dd9b697e0c92c542898d3839403/apk/translator-1.7.apk",
+    "sha256": "57d21d491d073189fddde775bc2d079799e1b8a52d0da20d86906aa425400fd2",
+    "notes": "Камера, китайский → русский: точная модель Hy-MT3 (пакет 1,3 ГБ, качается в Настройках по нажатию), перевод по предложениям с кнопкой «Прервать»; база v4 («стрела» = 动臂, узлы техники)"
   },
   "models": []
 }
