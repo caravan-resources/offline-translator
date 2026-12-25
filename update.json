@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 16,
-    "versionName": "1.6.1",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/c19561ae405bba36b79487f987548549b07f94bb/apk/translator-1.6.1.apk",
-    "sha256": "c14c38a00d02f437e9179096aae19c2c3f31b0c5afe25d3cb3e03c4b47cf65dd",
-    "notes": "Разговор: города в падежах («в Балхаше»), прошедшее время не теряется, нет пробелов перед запятой; «плохо расслышал — повторите» при неуверенном распознавании; предупреждение о лишнем «не» (kk→ru)"
+    "versionCode": 17,
+    "versionName": "1.6.2",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/b6945d5c21dddca6bbccc6d3273e1308d5b6d626/apk/translator-1.6.2.apk",
+    "sha256": "a61036cfc37c829abc9e00a701ca30d5f4c0c38299b89e068f4cfa839e14f117",
+    "notes": "Озвучку можно остановить; камера распознаёт снимок заново при смене языка (китайский); строки из цифр и знаков не переводятся, нет зацикливания; английские строки двуязычных страниц — с английского"
   },
   "models": []
 }
