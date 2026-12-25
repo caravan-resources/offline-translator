@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 23,
-    "versionName": "1.7.2",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/358ff1b1822e753982d289036c4518c215ec1b2a/apk/translator-1.7.2.apk",
-    "sha256": "b21047983dee5042efaeed498d0f11e4e95ccf92fc9db755ebd0e9d99007eb7a",
-    "notes": "Разговор с казахского: вопрос с «ма/ме/ба…» остаётся вопросом, время словами («он екіден он минут кетті») — 12:10, глаголы не принимаются за названия"
+    "versionCode": 24,
+    "versionName": "1.7.3",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/dd88972f58b22c1527be01664cc2ad8b7546e3c2/apk/translator-1.7.3.apk",
+    "sha256": "d1dfdf8c067354e4a5d7c50b9c3f896c7dda0f2dfd4c4f6b557c7e1c59abfe19",
+    "notes": "Точное распознавание казахской речи (GigaAM, пакет 225 МБ в Настройках); автостоп не путает голос с фоном и не обрывает тихую речь"
   },
   "models": []
 }
