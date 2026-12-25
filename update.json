@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 21,
-    "versionName": "1.7",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/450a939e33512dd9b697e0c92c542898d3839403/apk/translator-1.7.apk",
-    "sha256": "57d21d491d073189fddde775bc2d079799e1b8a52d0da20d86906aa425400fd2",
-    "notes": "Камера, китайский → русский: точная модель Hy-MT3 (пакет 1,3 ГБ, качается в Настройках по нажатию), перевод по предложениям с кнопкой «Прервать»; база v4 («стрела» = 动臂, узлы техники)"
+    "versionCode": 22,
+    "versionName": "1.7.1",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/a01c19dff1fb9a484fd9812e2c2c3e6f5db4f5e2/apk/translator-1.7.1.apk",
+    "sha256": "93f5a6ec1fb08004e021861ae83195e924031b93067df323aef73d7e2295e5d3",
+    "notes": "Камера, китайский: подписи и «注意:» не вклеиваются в фразы, ошибка распознавания в термине исправляется по базе (с пометкой), без ложной пометки о числах; база v5 (增程器, 热态, 卸压阀…)"
   },
   "models": []
 }
