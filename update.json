@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 17,
-    "versionName": "1.6.2",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/b6945d5c21dddca6bbccc6d3273e1308d5b6d626/apk/translator-1.6.2.apk",
-    "sha256": "a61036cfc37c829abc9e00a701ca30d5f4c0c38299b89e068f4cfa839e14f117",
-    "notes": "Озвучку можно остановить; камера распознаёт снимок заново при смене языка (китайский); строки из цифр и знаков не переводятся, нет зацикливания; английские строки двуязычных страниц — с английского"
+    "versionCode": 18,
+    "versionName": "1.6.3",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/6f45162053a3273f2303ad0b65e2f7e130f1c6ab/apk/translator-1.6.3.apk",
+    "sha256": "7323d91604e56e7a5ff8e00a5ecc3f68a1908d131d7dfc9ef82a5449b1674264",
+    "notes": "Камера, китайский: строки склеиваются в абзацы до перевода (слова не рвутся), точнее перевод снимка, «III» вместо «1I1», пометки о пропавших обозначениях (WP6, weichai.com) и запретах (请勿)"
   },
   "models": []
 }
