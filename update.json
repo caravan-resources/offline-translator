@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 26,
-    "versionName": "1.7.5",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/a1e144d34206cde8a03841b5b006a05a849c5557/apk/translator-1.7.5.apk",
-    "sha256": "3aa4bcd0113c3cf11f77791c752137245f1982328654e3076f58abf2ba8b5c4a",
-    "notes": "Голосовые и видео из WhatsApp: «Поделиться» → «Переводчик»; готовые фразы докладов о неисправности, сокращения (ГСМ, ПАРМ, ТО), имена"
+    "versionCode": 27,
+    "versionName": "1.7.6",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/8f7ec4c25feb1bb19d0cd6daeaa01cc3faf725da/apk/translator-1.7.6.apk",
+    "sha256": "d693972897f4d04d42dfae5141ec84cd0888c2a93bcc0a8f4a0e778422cccaa8",
+    "notes": "Точный перевод казахской речи: пакет Qwen3.5-4B-Kazakh (2,6 ГБ, скачивается по нажатию в Настройках)"
   },
   "models": []
 }
