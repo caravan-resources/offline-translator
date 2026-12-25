@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 19,
-    "versionName": "1.6.4",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/5efcb5d8675f26dc246e930c5e81f0e36f306d62/apk/translator-1.6.4.apk",
-    "sha256": "8d6ea9441b54df3da3fd2eb2e465e61728b964045f636719dbfcc57b12ae5130",
-    "notes": "Красное предупреждение у перевода правил безопасности (машинный перевод может перевернуть смысл); номера страниц не попадают в текст снимка"
+    "versionCode": 20,
+    "versionName": "1.6.5",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/f79c6feedbd23e54716446d1317b72c808e10325/apk/translator-1.6.5.apk",
+    "sha256": "0d1221e3a884b61e0c495771224c78a2dc8dba18546d172dd67c9e61f9b35e8a",
+    "notes": "База v3: фирмы (Weichai, Sany, XCMG, Tonly…) и термины руководств; 82 готовые фразы из руководств zh→ru (строповка, обкатка, ТО) — целиком и по частям"
   },
   "models": []
 }
