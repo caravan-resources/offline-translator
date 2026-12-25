@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 25,
-    "versionName": "1.7.4",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/ee4e2aec41e58cacbe2233e25581caaf13144888/apk/translator-1.7.4.apk",
-    "sha256": "e02f2f11d04862851c6dc2067cacbd9eefc10db15e3e2370a156a92c263001e6",
-    "notes": "Разговор: автостоп по голосу (Silero), пауза 2,5 с, режим «Вручную», кнопка «Очистить», «Мои имена»; длинная казахская речь по предложениям, номера цифрами"
+    "versionCode": 26,
+    "versionName": "1.7.5",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/a1e144d34206cde8a03841b5b006a05a849c5557/apk/translator-1.7.5.apk",
+    "sha256": "3aa4bcd0113c3cf11f77791c752137245f1982328654e3076f58abf2ba8b5c4a",
+    "notes": "Голосовые и видео из WhatsApp: «Поделиться» → «Переводчик»; готовые фразы докладов о неисправности, сокращения (ГСМ, ПАРМ, ТО), имена"
   },
   "models": []
 }
