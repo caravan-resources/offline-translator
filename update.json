@@ -1,15 +1,10 @@
 {
   "app": {
-    "versionCode": 28,
-    "versionName": "1.7.7",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/146621d42a9d9166019665bc1baa7d6558ea1224/apk/translator-1.7.7.apk",
-    "sha256": "3c5f84714283afddc66e662083d3b79a941081358e94485a66d227f19c388b46",
-    "notes": "Казахская речь с Qwen быстрее: модель грузится, пока вы говорите, и не выгружается после фразы; перевод виден по словам"
+    "versionCode": 29,
+    "versionName": "1.7.8",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/eab0a0934fa57fb7581c753e8ef247d7f541b11c/apk/translator-1.7.8.apk",
+    "sha256": "bfd7e5736783ccb324fb6a0d4a85783c578bb9a4280fade62131ab21b03f10c5",
+    "notes": "Быстрый черновик казахской речи: пакет kazRush (190 МБ, Настройки) переводит за секунды, пока Qwen уточняет; «Прервать» оставляет черновик. В журнале — потоки и ядра процессора."
   },
-  "models": [],
-  "versionCode": 29,
-  "versionName": "1.7.8",
-  "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/eab0a0934fa57fb7581c753e8ef247d7f541b11c/apk/translator-1.7.8.apk",
-  "sha256": "bfd7e5736783ccb324fb6a0d4a85783c578bb9a4280fade62131ab21b03f10c5",
-  "notes": "Быстрый черновик казахской речи: пакет kazRush (190 МБ, Настройки) переводит за секунды, пока Qwen уточняет; «Прервать» оставляет черновик. В журнале — потоки и ядра процессора."
+  "models": []
 }
