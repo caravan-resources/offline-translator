@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 27,
-    "versionName": "1.7.6",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/8f7ec4c25feb1bb19d0cd6daeaa01cc3faf725da/apk/translator-1.7.6.apk",
-    "sha256": "d693972897f4d04d42dfae5141ec84cd0888c2a93bcc0a8f4a0e778422cccaa8",
-    "notes": "Точный перевод казахской речи: пакет Qwen3.5-4B-Kazakh (2,6 ГБ, скачивается по нажатию в Настройках)"
+    "versionCode": 28,
+    "versionName": "1.7.7",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/146621d42a9d9166019665bc1baa7d6558ea1224/apk/translator-1.7.7.apk",
+    "sha256": "3c5f84714283afddc66e662083d3b79a941081358e94485a66d227f19c388b46",
+    "notes": "Казахская речь с Qwen быстрее: модель грузится, пока вы говорите, и не выгружается после фразы; перевод виден по словам"
   },
   "models": []
 }
