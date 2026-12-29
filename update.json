@@ -2,8 +2,8 @@
   "app": {
     "versionCode": 30,
     "versionName": "1.7.9",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/be548e7f61f3900a92e36faf97958d1fcf3f2fd8/apk/translator-1.7.9.apk",
-    "sha256": "d36ca6df7dc6e7bf70671b513d8807185cf4d92f6272551529c4e3a9200fed02",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/79cee2ae74663ea9110142d4fff6cc6aec92f718/apk/translator-1.7.9.apk",
+    "sha256": "69d73ca0293772bbbfa1de2f0bcdd08e34d858b14d74403f801df7f3f6753361",
     "notes": "«Разговор»: «Салам алейкум» распознаётся целиком, русские вопросы подряд («как жизнь, как учёба») переводятся по отдельности, Qwen держит «вы» и обращения вроде «Ілеке», лишняя подсказка «Или = Іле» убрана"
   },
   "models": []
