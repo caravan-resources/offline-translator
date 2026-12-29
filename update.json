@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 30,
-    "versionName": "1.7.9",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/79cee2ae74663ea9110142d4fff6cc6aec92f718/apk/translator-1.7.9.apk",
-    "sha256": "69d73ca0293772bbbfa1de2f0bcdd08e34d858b14d74403f801df7f3f6753361",
-    "notes": "«Разговор»: «Салам алейкум» распознаётся целиком, русские вопросы подряд («как жизнь, как учёба») переводятся по отдельности, Qwen держит «вы» и обращения вроде «Ілеке», лишняя подсказка «Или = Іле» убрана"
+    "versionCode": 31,
+    "versionName": "1.7.10",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/01a8e4135f80532574689bd345948d3f2e626471/apk/translator-1.7.10.apk",
+    "sha256": "b4bc1026c6e1bbd150db5839050d594039acbb8bb6ab9a90a0b7918fa2a5b553",
+    "notes": "«Разговор»: готовые разговорные фразы (как дела, как учёба, в семье всё благополучно?), «Салам алейкум» целиком, обращения вроде «Ілеке» как имена, Qwen держит «вы», лишняя подсказка «Или = Іле» убрана"
   },
   "models": []
 }
