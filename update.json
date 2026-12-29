@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 29,
-    "versionName": "1.7.8",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/eab0a0934fa57fb7581c753e8ef247d7f541b11c/apk/translator-1.7.8.apk",
-    "sha256": "bfd7e5736783ccb324fb6a0d4a85783c578bb9a4280fade62131ab21b03f10c5",
-    "notes": "Быстрый черновик казахской речи: пакет kazRush (190 МБ, Настройки) переводит за секунды, пока Qwen уточняет; «Прервать» оставляет черновик. В журнале — потоки и ядра процессора."
+    "versionCode": 30,
+    "versionName": "1.7.9",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/be548e7f61f3900a92e36faf97958d1fcf3f2fd8/apk/translator-1.7.9.apk",
+    "sha256": "d36ca6df7dc6e7bf70671b513d8807185cf4d92f6272551529c4e3a9200fed02",
+    "notes": "«Разговор»: «Салам алейкум» распознаётся целиком, русские вопросы подряд («как жизнь, как учёба») переводятся по отдельности, Qwen держит «вы» и обращения вроде «Ілеке», лишняя подсказка «Или = Іле» убрана"
   },
   "models": []
 }
