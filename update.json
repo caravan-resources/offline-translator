@@ -1,10 +1,10 @@
 {
   "app": {
-    "versionCode": 31,
-    "versionName": "1.7.10",
-    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/01a8e4135f80532574689bd345948d3f2e626471/apk/translator-1.7.10.apk",
-    "sha256": "b4bc1026c6e1bbd150db5839050d594039acbb8bb6ab9a90a0b7918fa2a5b553",
-    "notes": "«Разговор»: готовые разговорные фразы (как дела, как учёба, в семье всё благополучно?), «Салам алейкум» целиком, обращения вроде «Ілеке» как имена, Qwen держит «вы», лишняя подсказка «Или = Іле» убрана"
+    "versionCode": 32,
+    "versionName": "1.7.11",
+    "url": "https://raw.githubusercontent.com/caravan-resources/offline-translator/da740429ecacf67a4a60c8a5fd3ce3866ed3c87d/apk/translator-1.7.11.apk",
+    "sha256": "f2a6458f9c6d9a4a54a1353c745db8721c036a9a570cfdca3db6aff23f30c9d4",
+    "notes": "«Разговор»: ласковое обращение по имени из «Моих имён» (например, на -еке) узнаётся и остаётся обращением"
   },
   "models": []
 }
